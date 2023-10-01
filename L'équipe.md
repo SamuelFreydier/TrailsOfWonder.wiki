@@ -10,7 +10,7 @@ _Holà matelot ! Prépare toi à lever l'ancre, nous partons à l'aventure... No
 
 <img src="https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/547bc7fe-981e-4eb5-9788-2464feb380ad" width="150"/>
 
-Je viens du Puy-en-Velay où j'ai effectué un DUT Informatique avant de voyager vers les contrées de Clermont-Ferrand pour suivre une formation d'ingénieur en informatique à l'ISIMA, dont la mascotte, une souris, a inspiré le nom de notre équipe. Je suis spécialisé dans le Génie Logiciel parce que j'adore quand un logiciel est géré et maintenu proprement et je me suis ensuite dirigé vers une Maîtrise en Informatique (jeux-vidéo) à l'Université du Québec à Chicoutimi en 2023.
+Je viens du Puy-en-Velay où j'ai effectué un DUT Informatique avant de voyager vers les contrées de Clermont-Ferrand pour suivre une formation d'ingénieur en informatique à l'ISIMA, dont la mascotte, une souris, a inspiré le nom de notre équipe. Je suis spécialisé dans le Génie Logiciel parce que j'adore quand un logiciel est géré et maintenu proprement. Je me suis ensuite dirigé vers une Maîtrise en Informatique (jeux-vidéo) à l'Université du Québec à Chicoutimi en 2023.
 
 J'ai un attrait fort pour les plateformes mobiles, notamment via le développement d'applications où les aspects ludique et utilitaire sont couplés et sont une composante forte du produit final. J'ai déjà touché du doigt l'IDE Android Studio par le passé pour créer une application mobile de Tamagochi en Java. J'ai également développé une application mobile en C++/Qt permettant de superviser et piloter un terrarium à distance (plante sous cloche munie de capteurs). Trails of Wonder me permettra de me lancer corps et âme dans le langage Kotlin que je découvre totalement.
 
