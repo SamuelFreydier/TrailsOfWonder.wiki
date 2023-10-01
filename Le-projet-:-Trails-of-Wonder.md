@@ -4,4 +4,4 @@ Trails of Wonder est une **application mobile** sur laquelle des utilisateurs pe
 
 # Spécifications techniques
 
-L'application est codée en **Kotlin** via l'IDE **Android Studio**. Elle est compatible avec l'API **Lollipop** de Android 5.0 (Supportée par plus de 99% des appareils).
+L'application est codée en **Kotlin** via l'IDE **Android Studio**. Elle est compatible avec l'API **Lollipop** de Android 5.0, supportée par plus de 99% des appareils.
