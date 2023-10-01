@@ -1,1 +1,5 @@
-Welcome to the TreasureChest wiki!
+Bienvenue sur le Wiki du projet Trails of Wonder !
+
+Table des matières :
+- [L'équipe](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/L'%C3%A9quipe)
+- [Le projet : Trails of Wonder](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Le-projet-:-Trails-of-Wonder)
