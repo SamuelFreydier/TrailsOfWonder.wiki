@@ -32,3 +32,19 @@ Geocaching est une application développée par Groundspeak Inc. et dont le but 
 - Position connue de la géocache (pas de jeu d'enquête par indices successifs)
 - Fonctionnalités payantes comme la pose de cache ou le fait que beaucoup de caches soient bloquées
 - Pas de tracking pendant la progression (juste une notification lorsque la cache a été trouvée)
+
+## Piste & Trésor
+
+Piste & Trésor est une application développée par Furet Company proposant diverses randonnées, chasses au trésor, escapes game ou jeux similaires à Geocaching. Divers mini-jeux ont été développés au sein de chaque jeu de piste (reconnaissance d'image, réalité augmentée, 7 erreurs, puzzle...).
+
+**Points forts** :
+- Côté ludique mis en avant (pluralité des modes de jeux proposés)
+- Grande panoplie de jeux de piste disponibles
+- Jeu d'enquête progressif
+- Voyage libre, sans route toute tracée, incitant à la découverte
+
+**Points faibles** :
+- Pas de tracking pendant la progression (cela se joue en local après avoir téléchargé la chasse au trésor voulue)
+- Pas de création de chasse au trésor (uniquement les chasses créées par les développeurs)
+- Les chasses au trésor disponibles ne couvrent que la France et la Belgique
+
