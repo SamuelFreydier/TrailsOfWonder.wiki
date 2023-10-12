@@ -97,7 +97,6 @@ Les guides, bien que complets et suffisants pour découvrir les points d'intér�
 
 Joseph utilise fréquemment Google Maps sur son téléphone afin de se repérer quand il est vraiment perdu, ou bien pour calculer des itinéraires en voiture sur de longues distances. Il parcourt également de nombreux forums en ligne pour se renseigner sur les activités locales et les meilleurs lieux à visiter.
 
-
 ## Compétiteurs
 
 Cette section présente les applications existantes œuvrant dans le même domaine d'application (ou au moins en partie) et analyse les différents points forts et points faibles par rapport à Trails of Wonder.
