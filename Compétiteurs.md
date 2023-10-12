@@ -17,3 +17,18 @@ Google Maps est l'application la plus consultée pour découvrir des activités 
 - Pas de hub communautaire, ne propose que les points d'intérêts connus et référencés
 - Pas de tracking (de la progression ou de la position), rendant difficile l'accompagnement
 - ...Propose les chemins les plus optimisés (pas de possibilité de découverte)
+
+## Geocaching
+
+Geocaching est une application développée par Groundspeak Inc. et dont le but est de trouver des trésors dissimulés dans le monde, appelés des géocaches.
+
+**Points forts** :
+- Communauté de chasseurs de trésors déjà grande et active
+- Déjà plusieurs milliers de géocaches disponibles
+- Possibilité de demander des conseils, des astuces ou des instructions
+- Voyage libre jusqu'à la géocache, sans route toute tracée
+
+**Points faibles** : 
+- Position connue de la géocache (pas de jeu d'enquête par indices successifs)
+- Fonctionnalités payantes comme la pose de cache ou le fait que beaucoup de caches soient bloquées
+- Pas de tracking pendant la progression (juste une notification lorsque la cache a été trouvée)
