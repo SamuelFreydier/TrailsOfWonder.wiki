@@ -20,11 +20,11 @@ Ainsi, les fonctionnalités de création, de partage (au moins privé), et de je
 
 ### Julien AMIGON
 
+<img src="https://github.com/SamuelFreydier/TrailsOfWonder/assets/115064569/a9d2e6c1-9802-4c84-b8bf-97c2c0820654"/>
+
 Je suis Julien Amigon, originaire du Puy-de-Dôme où j'ai effectué la majorité de mes études. J'ai débuté mon voyage dans l'informatique par une licence; avec une spécialité de mathématiques financière, avant de rejoindre l'ISIMA dans le but de devenir ingénieur comme mon confère Samuel. Je suis cependant partie dans la section Réseaux et Sécurité informatique, avant de finir mes études ici, à l'UQAC, en Maîtrise en Informatique (jeux-vidéo).
 
 Je n'ai jamais fait de développement mobile, mais c'est un domaine qui m'intéresse aussi. Ce projet sera donc l'occasion pour moi de le découvrir. J'ai cependant de bonne notions en orienté objet (Java, C++), utiles pour bien appréhender le Kotlin.
 J'attends donc quelque peu de ce projet afin d'avoir un bon démarrage donc le monde des projets d'applications mobiles.
 
 Je vais cependant rejoindre Samuel principalement sur les points UI, de création et du jeu qui sont à mon sens indispensable. Le maitre doit pouvoir avoir une interface de création claire, et un visuel un temps en réel sur la situation, tandis que les joueurs doivent accéder aux informations les concernant sans se prendre la tête. Je rajouterai une section sur le leaderboard au final, avec les temps de chacun.
-
-<img src="https://github.com/SamuelFreydier/TrailsOfWonder/assets/115064569/a9d2e6c1-9802-4c84-b8bf-97c2c0820654"/>
