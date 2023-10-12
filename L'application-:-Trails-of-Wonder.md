@@ -8,11 +8,11 @@ L'application s'adresse d'une part aux voyageurs et amateurs de randonnée, pouv
 
 Vous pouvez consulter les [proto-personas](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Proto%E2%80%90personas) pour avoir une meilleure représentation du public cible.
 
-### Proto-personas
+## Proto-personas
 
 Cette section présente une poignée d'archétypes d'utilisateurs cibles de l'application.
 
-#### Timothée Grand, 21 ans, étudiant membre du BDE de son école d’ingénieurs en informatique à Clermont-Ferrand
+### Timothée Grand, 21 ans, étudiant membre du BDE de son école d’ingénieurs en informatique à Clermont-Ferrand
 
 **Organise des événements pour les étudiants de l’école.**
 
@@ -42,7 +42,7 @@ Ayant déjà organisé ce genre d’activités, il lui est déjà arrivé que de
 Timothée utilise fréquemment les réseaux comme Discord ou WhatsApp, où les équipes peuvent communiquer avec lui durant toute la durée de l’événement (pour confirmer un indice, l’organisation de l’événement, ou pour toute situation anormale).
 De plus, il dispose d’un Drive pour stocker des photos et des sons relatifs aux indices, puis les distribuer via les réseaux susmentionnés.
 
-#### Karine Fanget, 42 ans, mère de 2 enfants de 10 et 7 ans, enseignante d’EPS au collège Jules Vallès du Puy-en-Velay.
+### Karine Fanget, 42 ans, mère de 2 enfants de 10 et 7 ans, enseignante d’EPS au collège Jules Vallès du Puy-en-Velay.
 
 **Accompagne les sorties en plein air de l'école et organise les courses d'orientation du programme d'EPS.**
 
@@ -68,7 +68,7 @@ Les élèves, encore en jeune âge, ont tendance pour la plupart à se perdre et
 
 Karine automatise le plus possible tout ce qu’elle peut dans sa vie. Elle utilise des applications pour prédire ses repas de la semaine, ou ranger automatiquement ses tâches à faire dans une TODO List répartie sur une semaine.
 
-#### Joseph Giraudier, 65 ans, retraité, mari de Marie Giraudier, 64 ans, retraitée également, père de 3 enfants et grand-père de 6 petits-enfants.
+### Joseph Giraudier, 65 ans, retraité, mari de Marie Giraudier, 64 ans, retraitée également, père de 3 enfants et grand-père de 6 petits-enfants.
 
 **Profite de sa retraite pour faire les voyages dont il a toujours rêvés avec sa femme, vers des contrées lointaines et inconnues.**
 
