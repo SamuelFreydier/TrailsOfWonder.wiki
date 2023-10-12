@@ -57,3 +57,32 @@ Les élèves, encore en jeune âge, ont tendance pour la plupart à se perdre et
 **Comportements** :
 
 Karine automatise le plus possible tout ce qu’elle peut dans sa vie. Elle utilise des applications pour prédire ses repas de la semaine, ou ranger automatiquement ses tâches à faire dans une TODO List répartie sur une semaine.
+
+## Joseph Giraudier, 65 ans, retraité, mari de Marie Giraudier, 64 ans, retraitée également, père de 3 enfants et grand-père de 6 petits-enfants.
+
+**Profite de sa retraite pour faire les voyages dont il a toujours rêvés avec sa femme, vers des contrées lointaines et inconnues.**
+
+**Passions** :
+- L'histoire (l'Histoire en général + les cultures locales)
+- La faune et la flore, en particulier les arbres et les oiseaux
+- Les randonnées
+- Aller au restaurant
+
+**Personnalité** :
+- Frivole depuis qu'il n'a plus de travail
+- Courageux voire téméraire
+- Curieux
+- Gourmand
+- Aventureux
+
+**Objectifs** :
+
+Après plusieurs années d'économies avec sa femme, et maintenant que le couple est à la retraite, ils aimeraient changer d'air et faire un tour du monde en passant par tous les continents. Bien que munis de guides et de cartes en tout genre, Joseph aimerait une manière plus ludique et plus challengeante de découvrir des lieux plus insolites. De plus, il aime tout particulièrement battre ses propres sentiers dans la nature. 
+
+**Frustrations** :
+
+Les guides, bien que complets et suffisants pour découvrir les points d'intérêt remarquables d'une région, semblent trop linéaires et trop directs pour Joseph, qui souhaite vivre son voyage comme une aventure. Il aimerait découvrir des lieux moins submergés par la masse touristique, mais tout de même intéressants et recommandés par la population locale. Il aime être stimulé durant une activité, et simplement marcher en suivant une route tracée ne lui procure pas ce sentiment.
+
+**Comportements** :
+
+Joseph utilise fréquemment Google Maps sur son téléphone afin de se repérer quand il est vraiment perdu, ou bien pour calculer des itinéraires en voiture sur de longues distances. Il parcourt également de nombreux forums en ligne pour se renseigner sur les activités locales et les meilleurs lieux à visiter.
