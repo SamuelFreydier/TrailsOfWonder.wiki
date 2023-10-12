@@ -1,0 +1,33 @@
+# Proto-personas
+
+Cette section présente une poignée d'archétypes d'utilisateurs cibles de l'application.
+
+## Timothée Grand, 21 ans, étudiant membre du BDE de son école d’ingénieurs en informatique à Clermont-Ferrand
+
+**Organise des événements pour les étudiants de l’école.**
+
+**Passions** :
+- La randonnée
+- Les enquêtes
+- Les jeux de société
+- Pékin Express
+
+**Personnalité** :
+- Sociable
+- Amical 
+- Espiègle
+- Fourbe
+- Aventureux
+
+**Objectifs** :
+
+Il souhaiterait organiser des chasses au trésor ou courses d’orientation avec des récompenses à la clé, opposant différentes équipes composées des étudiants de l’école. La région regorge de paradis naturels à découvrir, ainsi que la merveilleuse ville de Clermont-Ferrand. Il voudrait ainsi organiser des chasses au trésor ludiques de façon récurrente, notamment pour aider les nouveaux étudiants à s’intégrer.
+
+**Frustrations** :
+
+Ayant déjà organisé ce genre d’activités, il lui est déjà arrivé que des indices se perdent entre le jour de la préparation et le jour de la chasse (intempéries, vent, animaux, vol), ce qui cassait complètement le jeu. De plus, il était donc forcé d’être présent en cas de mauvaise surprise de ce genre, ce qui n’était pas de tout repos, et pas toujours possible si plusieurs équipes s’affrontent et vivent l’aventure à divers endroits. Enfin, il n’est pas forcément évident de faire démarrer l’aventure à toutes les équipes au même moment (contraintes d’organisation et retards). La meilleure manière est donc d’utiliser un chronomètre pour pouvoir effectuer les chasses de manière asynchrone, ce qui est difficile à mettre en place pour une chasse créée manuellement.
+
+**Comportements** :
+
+Timothée utilise fréquemment les réseaux comme Discord ou WhatsApp, où les équipes peuvent communiquer avec lui durant toute la durée de l’événement (pour confirmer un indice, l’organisation de l’événement, ou pour toute situation anormale).
+De plus, il dispose d’un Drive pour stocker des photos et des sons relatifs aux indices, puis les distribuer via les réseaux susmentionnés.
