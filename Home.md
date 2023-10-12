@@ -6,3 +6,4 @@ Table des matières :
     1. [Public cible](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/L'application-:-Trails-of-Wonder#public-cible)
     2. [Proto-personas](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/L'application-:-Trails-of-Wonder#proto-personas)
     3. [Compétiteurs](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/L'application-:-Trails-of-Wonder#comp%C3%A9titeurs)
+    4. [Valeur ajoutée](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/L'application-:-Trails-of-Wonder#valeur-ajout%C3%A9e)
