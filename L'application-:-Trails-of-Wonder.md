@@ -147,6 +147,29 @@ Piste & Trésor est une application développée par Furet Company proposant div
 - Pas de création de chasse au trésor (uniquement les chasses créées par les développeurs)
 - Les chasses au trésor disponibles ne couvrent que la France et la Belgique
 
+## Valeur ajoutée
+
+Pour répondre aux besoins des **amateurs de voyage et de découverte** tels que Joseph, l'application doit apporter :
+- Une couverture mondiale, via potentiellement une intégration de Google Maps ou d'un simili dans l'application.
+- Un système de détection des chasses disponibles à proximité (la "proximité" étant configurable, disons 15 km par défaut).
+- Hors des sentiers battus, il n'est pas pratique de sortir son téléphone pour vérifier si l'utilisateur s'est bien arrêté sur un point d'arrêt. Il faut que le téléphone puisse vibrer dès que l'utilisateur ne bouge plus pendant un laps de temps et qu'il est au bon endroit (adaptation contextuelle). 
+- Il faudrait également ajouter une option pour signaler à un utilisateur qu'il est allé trop loin dans la mauvaise direction, une situation qui pourrait être frustrante mais aussi dangereuse selon les lieux. Cela doit rester une option car certains aiment être lâchés dans la nature sans guide, et d'autres n'utiliseraient cette application qu'en tant que prétexte pour découvrir de nouveaux lieux.
+- La route ne doit surtout pas être tracée par l'application car il s'agit là d'un jeu d'enquête et de découverte.
+
+Pour répondre aux besoins des **organisateurs d'événements** tels que Timothée et Karine, l'application doit apporter :
+- La création des chasses au trésor de A à Z (point d'arrivée comme pour le geocaching et étapes avec indices, mais ici la destination n'est pas connue dès le début et il faut découvrir les indices un à un pour accéder aux suivants).
+- Un partage facile de ces chasses. Cette action est plus pratique via un lien à partager pour les cas de figure de Timothée et Karine, mais un HUB est tout aussi pertinent pour des chasses accessibles à un plus grand public.
+- Le tracking des différents participants pour s'adapter au mieux à chaque équipe et calculer leur score, ou des récompenses à attribuer à la fin. Pour des chasses grand publics (via le HUB notamment), il faut ajouter la possibilité d'enlever le tracking qui pourrait à juste titre en déranger plus d'un (l'aspect compétitionnel n'étant pas de mise).
+- Un chat permettant de discuter avec le créateur de la chasse au trésor, en cas de souci.
+
+Trails of Wonder permettrait ainsi d'utiliser un service comme Google Maps à son avantage et non de s'y opposer, en y apposant par-dessus une surcouche ludique et moins dirigiste, tout en propageant la portée de l'application à l'ensemble du monde, ce qui constitue un avantage par rapport à la couverture de Piste & Trésor.
+
+Contrairement à Geocaching, les fonctionnalités, telles que la création d'une chasse, son partage, et l'accessibilité à toutes les chasses à proximité, seraient gratuites. 
+
+De plus, le système est légèrement différent car la position finale n'est pas connue ici (seulement la position de départ avec le premier indice). Un système comme celui des géocaches pourrait être intégré plus tard dans l'application, mais ce n'est pas son but premier.
+
+Enfin, Geocaching et Piste & Trésor ne proposent pas le tracking qui permettrait à Trails of Wonder de gérer des événements en temps réel.
+
 ## Spécifications techniques
 
 L'application est codée en **Kotlin** via l'IDE **Android Studio**. Elle est compatible avec l'API **Lollipop** de Android 5.0, supportée par plus de 99% des appareils existants.
