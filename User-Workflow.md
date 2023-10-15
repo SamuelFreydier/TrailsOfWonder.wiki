@@ -6,4 +6,4 @@ Vous pouvez le retrouver en cliquant [ICI](https://app.flowmapp.com/share/projec
 
 ### Happy Path
 
-Le Happy Path (ou chemin idéal) a été identifié par les nœuds de couleur **verte** sur le diagramme. Il représente le chemin parcouru par un participant à une chasse au trésor disponible sur le hub de la communauté, comme cela correspond au cas d'utilisation le plus probable.
+Le Happy Path (ou chemin idéal) a été identifié par les nœuds de couleur **verte** sur le diagramme du flux d'utilisation. Il représente le chemin parcouru par un participant à une chasse au trésor disponible sur le hub de la communauté, comme cela correspond au cas d'utilisation le plus probable.
