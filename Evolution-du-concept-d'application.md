@@ -2,7 +2,7 @@
 
 ## Prototype Alpha (20/11/2023)
 
-Le prototype alpha comporte l'ensemble des fonctionnalités clé de l'application : l'authentification, la localisation, la création d'une chasse au trésor (avec configuration des indices), la participation à une chasse au trésor (avec révélation progressive des indices), la page de profil permettant d'éditer ses chasses, et un système de commentaires pour les chasses publiées.
+Le prototype alpha comporte l'ensemble des fonctionnalités clé de l'application : l'authentification, la localisation, la création d'une chasse au trésor (avec configuration des indices), la participation à une chasse au trésor (avec révélation progressive des indices), la page de profil permettant d'éditer ses chasses, et un système de commentaires pour les chasses publiées. En revanche, des problématiques d'ergonomie et d'utilisabilité ont été soulevées et seront explorées dans les prochaines semaines, notamment en réponse à un test d'utilisabilité que nous avons réalisé (à venir).
 
 Lors de la réalisation du prototype alpha, nous avons pu constater les lacunes (ou à minima, les points d'amélioration) de certaines de nos idées initiales et avons pris l'initiative de les modifier directement dans l'implémentation. Ci-dessous sont décrits les changements les plus majeurs que nous avons effectués.
 
