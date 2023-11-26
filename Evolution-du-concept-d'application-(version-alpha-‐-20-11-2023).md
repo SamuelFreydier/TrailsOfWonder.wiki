@@ -15,7 +15,7 @@ Cependant, notre application exige une certaine fluidité de navigation entre le
 
 - Le profil de l'utilisateur.
 
-Concept initial : 
+Concept initial de la page d'accueil : 
 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/50cb6b8c-f48e-41eb-a7f4-6146cc133a46)
 
