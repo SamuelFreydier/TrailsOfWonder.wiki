@@ -34,3 +34,35 @@ Finalement, nous avons opté pour une connexion obligatoire de tous les utilisat
 - En termes d'implémentation avec Firebase, il était beaucoup plus aisé de gérer deux états (utilisateur non connecté et utilisateur connecté), pris en charge par Firebase Auth. Un état intermédiaire aurait accru la complexité de l'application, d'une part en termes de développement, mais également pour un nouvel utilisateur (des questionnements émergeraient comme : "est-ce que les données de ma chasse sont conservées en mode Guest ou non ?"). De plus, nous avons géré les chasses dans Firestore de telle manière à ce qu'une nouvelle chasse "OngoingHunt" soit associée à l'utilisateur lorsqu'il y participe. Nous gérons ainsi toutes les chasses à distance sur une même base Firestore au lieu de faire un mélange Firestore/Base de données locale.
 
 En termes d'évolution, aucune page n'a été modifiée, en revanche l'utilisateur est automatiquement redirigé vers la page de Login s'il n'est pas connecté ou s'il se déconnecte.
+
+### Configuration des indices d'une chasse
+
+Auparavant, lorsqu'un utilisateur souhaitait créer une chasse, il devait configurer les indices un à un dans l'ordre, sans jamais revenir au récapitulatif des indices. Ce n'est que lorsqu'il souhaitait éditer la chasse après coup qu'il avait accès à la liste des indices de sa chasse et qu'il pouvait changer leur ordre. De plus, il était obligé d'ajouter des indices jusqu'à l'indice labellisé "Dernier indice". Nous trouvions cette approche un peu bancale et manquant grandement de flexibilité.
+
+À présent, lors du clic sur le bouton de configuration des indices, l'utilisateur arrive directement sur la page récapitulatif des indices (vide initialement), et clique sur le bouton "+" pour ajouter un nouvel indice dès qu'il le souhaite. Dès qu'un indice est ajouté, l'utilisateur est redirigé sur le récapitulatif des indices. Il n'a pas besoin de spécifier quel indice est le dernier car il n'a pas besoin de cette indication pour mettre un terme à la configuration. Le dernier indice est donc naturellement le dernier de la liste et peut changer selon les réagencements de l'utilisateur. De plus, cette approche permet à l'utilisateur de créer sa chasse un jour sans créer d'indices, et de les ajouter progressivement à sa convenance dans le mode édition de la chasse.
+
+Il s'agit donc avant tout d'une amélioration pour les organisateurs des événements, qui peuvent initialiser les métadonnées de leur chasse tout en laissant une liste vierge d'indices, et les ajouter plus tard quand ils auront le temps, sans les induire en erreur avec un bouton "Dernier indice" qui importe peu étant donné que le dernier indice sera toujours le dernier de la liste. La création de chasse est alors moins confusante et plus permissive.
+
+Concept initial 1/2 (page de configuration d'un indice, sur laquelle on atterrit dès que l'on clique sur la configuration des indices quand on crée une chasse) : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/1ddec593-ce80-4c1e-a42b-a64137663c1b)
+
+Concept initial 2/2 (configuration des informations de l'indice, dont le bouton "Dernier indice" pour arrêter la configuration) : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/23e6cab6-5e46-4291-9108-805125ec1ad0)
+
+Evolution du concept 1/4 (page récapitulatif des indices comme dans le mode édition) : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/d20c6ab8-0215-4d52-909a-db63094b8202)
+
+Evolution du concept 2/4 (page de configuration de la position de l'indice) : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/f2b43708-be20-4859-b8e9-a3e44674e782)
+
+Evolution du concept 3/4 (page de configuration des informations de l'indice sans le "Dernier indice" superflu) : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/3215dc94-7f04-4aee-9254-3b01bf77aa99)
+
+Evolution du concept 4/4 (page récapitulatif des indices avec l'indice nouvellement ajouté et la possibilité de s'arrêter ici) : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/ec64447b-4c6b-4e05-9994-6e8360ccf280)
