@@ -111,14 +111,17 @@ De plus, nous avons des résultats au questionnaire SUS de 95, 90, 90 et 75 pour
 
 Les problèmes les plus critiques ont été identifiés lors de la participation à une chasse. Il s'agit de la tâche où les participants ont eu le plus de difficulté. Comme il s'agit d'une fonctionnalité clé de l'application, ces problèmes sont particulièrement critiques, les voici : 
 
-- [CRITIQUE] Sur la page de recherche d'indice, il n'est pas clair que l'utilisateur doit se déplacer à l'indice puis le valider en cliquant sur "Valider la position". De plus, le bouton manque de visibilité (+ le jour des tests, nous avions oublié d'afficher le premier indice qui permet de donner les premières indications de la chasse courante). **Solution** : Rendre le bouton plus visible, indiquer à l'utilisateur clairement qu'il doit se déplacer.
+- [CRITIQUE] Sur la page de recherche d'indices, il n'est pas clair que l'utilisateur doit se déplacer à l'indice puis le valider en cliquant sur "Valider la position". De plus, le bouton manque de visibilité (+ le jour des tests, nous avions oublié d'afficher le premier indice qui permet de donner les premières indications de la chasse courante). **Solution** : Rendre le bouton plus visible, indiquer à l'utilisateur clairement qu'il doit se déplacer.
 - [IMPORTANT] Sur la page d'accueil, les tags personnalisés ne sont pas pratiques à utiliser, et le filtrage est sensible à la casse. **Solution** : Rendre les tags prédéfinis et cliquables via un composant Chip, et rendre le filtrage texte non sensible à la casse. Lors de la création d'une chasse, l'ajout de tags se fait également en sélectionnant des Chips cliquables.
 
 Nos utilisateurs ont également été confus sur plusieurs aspects de la création de chasse : 
 - [IMPORTANT] La différence n'est pas claire entre les boutons Sauvegarder et Publier, ce qui induit une confusion chez l'utilisateur. **Solution** : Avoir un paramètre de visibilité configurable sur la page de création/édition de la chasse, et ainsi supprimer le bouton Publier.
 - [MINEUR] Il n'est pas clair que le bouton Indices permet de rajouter des indices. **Solution** : Renommer le texte du bouton en "Ajouter Indices".
 
-Les changements apportés sont décrits plus en détails dans la partie suivante : [Changements mis en place](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#changements-mis-en-place).
+Les changements apportés dans l'implémentation sont décrits plus en détails dans la partie suivante : [Changements mis en place](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#changements-mis-en-place).
 
 ### Changements mis en place
 
+#### Page de recherches d'indices
+
+Conformément au retour du test d'utilisabilité, nous avons ajouté un texte en italique entre les indices trouvés et le bouton de validation de position, pour indiquer à l'utilisateur qu'il doit se déplacer physiquement avant de valider sa position. Le bouton est également plus visible et le premier indice s'affiche correctement (il permet d'initier la chasse avec les premières indications).
