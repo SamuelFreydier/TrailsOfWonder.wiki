@@ -1,6 +1,6 @@
 # Evolution du concept d'application
 
-## Prototype Alpha (20/11/2023)
+## Journal de conception du Prototype Alpha (20/11/2023)
 
 Le prototype alpha comporte l'ensemble des fonctionnalités clé de l'application : l'authentification, la localisation, la création d'une chasse au trésor (avec configuration des indices), la participation à une chasse au trésor (avec révélation progressive des indices), la page de profil permettant d'éditer ses chasses, et un système de commentaires pour les chasses publiées. En revanche, des problématiques d'ergonomie et d'utilisabilité ont été soulevées et seront explorées dans les prochaines semaines, notamment en réponse à un test d'utilisabilité que nous avons réalisé (à venir).
 
@@ -68,3 +68,41 @@ Evolution du concept 3/4 (page de configuration des informations de l'indice san
 Evolution du concept 4/4 (page récapitulatif des indices avec l'indice nouvellement ajouté et la possibilité de s'arrêter ici) : 
 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/ec64447b-4c6b-4e05-9994-6e8360ccf280)
+
+## Journal de conception final (12/12/2023)
+
+### Tests d'utilisabilité
+
+#### Objectifs et méthodologie utilisée
+
+Le lundi 20 novembre 2023, nous avons effectué des tests d'utilisabilité en cours de Programmation de Plateformes Mobiles auprès d'autres étudiants. L'objectif était d'avoir un retour critique sur la facilité d'utilisation de l'application et l'aisance avec laquelle les utilisateurs accompliraient des tâches spécifiques. Nous voulions également découvrir des points de blocage potentiels que nous n'aurions pas envisagés (fonctionnalités difficiles d'accès, peu claires, entraînant un taux d'erreur notable), prendre compte du ressenti de l'utilisateur et recueillir des suggestions pour adapter l'application aux besoins de l'utilisateur, dans le cadre d'une conception centrée sur l'utilisateur.
+
+Nous avons donc effectué une préparation du test en amont, en établissant les tâches à réaliser pour chaque participant, les différents formulaires à soumettre aux utilisateurs, ainsi que les différents points d'observation pertinents.
+
+Nous avons donc mesuré le temps mis pour réaliser les tâches demandées, le taux de succès, et le nombre de fois que de l'aide a été demandée.
+
+Nous avons utilisé des méthodes reconnues pour recueillir le retour critique de chaque utilisateur.
+
+Pour chaque tâche terminée, le SEQ (Single Ease Question) est adressé à l'utilisateur : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/3e202ccc-7905-48ca-98da-cf2a983daab8)
+
+Une fois que l'utilisateur a fini de tester l'application, nous lui demandons de remplir le questionnaire SUS (System Usability Scale) constitué de 10 questions notées de 1 à 5, toutes basées sur le ressenti de l'utilisateur vis-à-vis de l'application.
+
+Malheureusement nous n'avons pu faire tester l'application qu'à 4 participants par manque de temps.
+
+Il est important de noter que les tests ont été réalisés sur émulateur et sans clavier. Les participants ont donc pris plus de temps à remplir des champs de texte en cliquant à la souris sur les touches du clavier virtuel de l'émulateur.
+
+#### Résultats bruts
+
+Voici le résultat du SEQ pour chaque tâche que nous avons fait tester. L'échelle va de 0 (très difficile) à 6 (très facile). Nous affichons la moyenne de ces résultats. Pour chaque tâche, on retrouve également la moyenne du temps mis pour son accomplissement, le taux de réussite et le nombre de fois que de l'aide a été requise. :
+
+- Créer un compte => 4.75/6 (un peu facile / facile) ; Temps mis : 1 min 02 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- Créer une chasse => 4/6 (un peu facile) ; Temps mis : 1 min 48 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- Ajouter des indices => 5/6 (facile) ; Temps mis : 42 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- Editer une chasse => 5.5/6 (facile / très facile) ; Temps mis : 5 sec pour trouver (après ça le processus est similaire à la création) ; Taux de réussite : 100% ; Demandes d'aide : 0
+- Publier une chasse => 4.75/6 (un peu facile / facile) ; Temps mis : 5 sec pour trouver le bouton ; Taux de réussite : 100% ; Demandes d'aide : 1
+- Participer à une chasse => 2.75/6 (un peu difficile / neutre) ; Temps mis : 2 min 27 sec ; Taux de réussite : 50% ; Demandes d'aide : 2
+- Laisser un commentaire sur une chasse => 6/6 (très facile) ; Temps mis : 27 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- Se déconnecter et se reconnecter => 5.5/6 (facile / très facile) ; Temps mis : 52 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+
+
