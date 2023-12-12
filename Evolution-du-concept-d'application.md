@@ -118,3 +118,7 @@ Nos utilisateurs ont également été confus sur plusieurs aspects de la créati
 - [IMPORTANT] La différence n'est pas claire entre les boutons Sauvegarder et Publier, ce qui induit une confusion chez l'utilisateur. **Solution** : Avoir un paramètre de visibilité configurable sur la page de création/édition de la chasse, et ainsi supprimer le bouton Publier.
 - [MINEUR] Il n'est pas clair que le bouton Indices permet de rajouter des indices. **Solution** : Renommer le texte du bouton en "Ajouter Indices".
 
+Les changements apportés sont décrits plus en détails dans la partie suivante : [Changements mis en place]().
+
+### Changements mis en place
+
