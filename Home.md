@@ -10,4 +10,5 @@ Table des matières :
 - [User Workflow](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/User-Workflow)
 - [Wireframe cliquable et croquis](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Wireframe-cliquable-et-croquis)
 - [Évolution du concept d'application](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application)
-    1. [Prototype Alpha](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#prototype-alpha-20112023)
+    1. [Journal de conception du Prototype Alpha](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#prototype-alpha-20112023)
+    2. [Journal de conception final](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#journal-de-conception-final-12122023)
