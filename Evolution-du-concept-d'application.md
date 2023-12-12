@@ -96,13 +96,13 @@ Il est important de noter que les tests ont été réalisés sur émulateur et s
 
 Voici le résultat du SEQ pour chaque tâche que nous avons fait tester. L'échelle va de 0 (très difficile) à 6 (très facile). Nous affichons la moyenne de ces résultats. Pour chaque tâche, on retrouve également la moyenne du temps mis pour son accomplissement, le taux de réussite et le nombre de fois que de l'aide a été requise. :
 
-- Créer un compte => 4.75/6 (un peu facile / facile) ; Temps mis : 1 min 02 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
-- Créer une chasse => 4/6 (un peu facile) ; Temps mis : 1 min 48 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
-- Ajouter des indices => 5/6 (facile) ; Temps mis : 42 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
-- Editer une chasse => 5.5/6 (facile / très facile) ; Temps mis : 5 sec pour trouver (après ça le processus est similaire à la création) ; Taux de réussite : 100% ; Demandes d'aide : 0
-- Publier une chasse => 4.75/6 (un peu facile / facile) ; Temps mis : 5 sec pour trouver le bouton ; Taux de réussite : 100% ; Demandes d'aide : 1
-- Participer à une chasse => 2.75/6 (un peu difficile / neutre) ; Temps mis : 2 min 27 sec ; Taux de réussite : 50% ; Demandes d'aide : 2
-- Laisser un commentaire sur une chasse => 6/6 (très facile) ; Temps mis : 27 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
-- Se déconnecter et se reconnecter => 5.5/6 (facile / très facile) ; Temps mis : 52 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- **Créer un compte** => 4.75/6 (un peu facile / facile) ; Temps mis : 1 min 02 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- **Créer une chasse** => 4/6 (un peu facile) ; Temps mis : 1 min 48 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- **Ajouter des indices** => 5/6 (facile) ; Temps mis : 42 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- **Editer une chasse** => 5.5/6 (facile / très facile) ; Temps mis : 5 sec pour trouver (après ça le processus est similaire à la création) ; Taux de réussite : 100% ; Demandes d'aide : 0
+- **Publier une chasse** => 4.75/6 (un peu facile / facile) ; Temps mis : 5 sec pour trouver le bouton ; Taux de réussite : 100% ; Demandes d'aide : 1
+- **Participer à une chasse** => 2.75/6 (un peu difficile / neutre) ; Temps mis : 2 min 27 sec ; Taux de réussite : 50% ; Demandes d'aide : 2
+- **Laisser un commentaire sur une chasse** => 6/6 (très facile) ; Temps mis : 27 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
+- **Se déconnecter et se reconnecter** => 5.5/6 (facile / très facile) ; Temps mis : 52 sec ; Taux de réussite : 100% ; Demandes d'aide : 0
 
 
