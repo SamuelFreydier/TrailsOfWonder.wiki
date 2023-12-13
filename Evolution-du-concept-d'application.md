@@ -148,4 +148,4 @@ Page de création de chasse avec le Switch de visibilité activé (Evolution) :
 
 #### Bouton Ajouter Indices
 
-Comme cela avait été demandé, nous avons modifié le texte du bouton "Indices" en "Ajouter Indices" pour mieux refléter son utilité et éviter là encore une réflexion inutile pour l'utilisateur. La modification est directement visible sur la dernière capture d'écran, dans la partie [Confusion entre Sauvegarde et Publication]().
+Comme cela avait été demandé, nous avons modifié le texte du bouton "Indices" en "Ajouter Indices" pour mieux refléter son utilité et éviter là encore une réflexion inutile pour l'utilisateur. La modification est directement visible sur la dernière capture d'écran, dans la partie [Confusion entre Sauvegarde et Publication](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#confusion-entre-sauvegarde-et-publication).
