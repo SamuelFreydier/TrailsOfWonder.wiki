@@ -197,3 +197,29 @@ L'intégralité de l'application est développée en Kotlin avec Jetpack Compose
 #### Authentification
 
 Afin d'accéder au cœur de l'application, l'utilisateur est obligé de s'inscrire/se connecter via un compte. L'intégralité du processus a été facilité par Firebase Authentication, et permet même aux utilisateurs de configurer un nouveau mot de passe par mail s'ils l'ont perdu.
+
+#### Création de chasse au trésor
+
+L'utilisateur peut aller sur la page de création et dans un premier temps renseigner les informations principales de la chasse qu'il souhaite créer. Il peut lui attribuer un nom, une localisation, une difficulté, un temps estimé pour la finir, des tags et décider de la rendre publique ou non. Une fois qu'il a terminé, il peut ajouter des indices, sauvegarder la chasse ou la supprimer. S'il décide d'ajouter des indices, il est redirigé sur une page récapitulative de tous les indices qu'il a configurés (vide la première fois). En cliquant sur le bouton d'ajout, il est redirigé sur une carte Google Maps indiquant sa position avec un bouton "Valider", pour poser l'indice à sa position actuelle. Il peut ensuite renseigner des informations sur l'indice (nom, description, mot de passe) puis valider. L'indice sera alors ajouté à la page récapitulative des indices, où il pourra l'éditer, le supprimer, ou changer l'ordre des différents indices les uns entre les autres.
+Afin de stocker les chasses au trésor et les indices, nous avons opté pour Firestore Database, une base de données NoSQL sous la forme de documents et de collections, fournie par la plateforme Firebase. Pour l'intégration Google Maps et la récupération de la localisation, nous avons utilisé les services Google de localisation. La récupération de la position actuelle se configure à l'aide d'un FusedLocationProviderClient, d'un locationCallback permettant de mettre à jour la variable dans le code, et d'une locationRequest permettant de spécifier les intervalles de mise à jour, ou la distance minimale requise... Ces requêtes sont lancées ou stoppées selon l'état de l'activité (onResume, onPause).
+
+#### Participation à une chasse au trésor
+
+Sur la page d'accueil, l'utilisateur peut défiler parmi toutes les chasses disponibles au grand public (accessibles depuis Firestore) et filtrer sa recherche via une barre de recherche et une sélection de tags souhaités. En cliquant sur une chasse, il arrive sur la page descriptive, avec toutes les informations nécessaires, ainsi que des commentaires laissés par les autres utilisateurs. C'est ici qu'il peut ajouter un commentaire également s'il le souhaite (les commentaires sont stockés sur Firestore). Il peut ensuite commencer la chasse. Il sera alors redirigé vers la page de création d'équipe, où il pourra donner un nom à son équipe et ajouter des membres. Cette page est cependant facultative et il peut directement lancer la chasse s'il le souhaite. Au lancement, cela crée une chasse en cours (stockée sur Firestore) et il arrive sur la page des indices trouvés, où le premier indice lui est dévoilé directement. Il doit alors se déplacer au bon endroit et cliquer sur "Valider la position", à la suite de quoi le prochain indice sera débloqué ou non. Lorsque tous les indices sont débloqués, l'utilisateur a gagné la chasse au trésor et est amené sur une page de victoire lui indiquant le temps qu'il a mis pour finir la chasse.
+
+#### Page de profil
+
+La page de profil de l'utilisateur lui permet de voir toutes les chasses qu'il a créées et de les éditer. En allant sur un autre onglet, il peut accéder à toutes les chasses auxquelles il participe mais qu'il n'a pas terminées, et peut les reprendre, ou bien communiquer avec le créateur de la chasse via un chat (les messages sont stockés sur Firestore). Enfin, il peut accéder à une page paramètres en cliquant sur l'engrenage, qui pour l'instant ne lui permet que de se déconnecter.
+
+#### Ajouts depuis le prototype alpha
+
+Voici une liste des changements qui ont été effectués entre la présentation du prototype alpha et la version finale : 
+
+- Les tags sont passés de personnalisés à prédéfinis sous forme de composants Chip
+- Page des indices trouvés beaucoup plus utilisable, avec affichage du premier indice et indications pour l'utilisateur.
+- Ajout d'une page de victoire indiquant le temps mis pour la chasse.
+- Suppression du bouton de publication au profit d'un Switch de visibilité.
+- Ajout du chat avec le créateur de la chasse.
+- Ajout d'un onglet sur le profil pour reprendre les chasses en cours.
+- Modification du bouton 'Indices' en 'Ajouter Indices'
+- Homogénéisation des couleurs et de l'esthétique. 
