@@ -125,3 +125,6 @@ Les changements apportés dans l'implémentation sont décrits plus en détails 
 #### Page de recherches d'indices
 
 Conformément au retour du test d'utilisabilité, nous avons ajouté un texte en italique entre les indices trouvés et le bouton de validation de position, pour indiquer à l'utilisateur qu'il doit se déplacer physiquement avant de valider sa position. Le bouton est également plus visible et le premier indice s'affiche correctement (il permet d'initier la chasse avec les premières indications).
+
+Page de recherches d'indices au commencement de la chasse (Evolution) :
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/0ab09391-1313-45e2-b190-af8e8e044073)
