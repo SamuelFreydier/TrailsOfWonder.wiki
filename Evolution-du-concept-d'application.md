@@ -127,12 +127,18 @@ Les changements apportés dans l'implémentation sont décrits plus en détails 
 
 Conformément au retour du test d'utilisabilité, nous avons ajouté un texte en italique entre les indices trouvés et le bouton de validation de position, pour indiquer à l'utilisateur qu'il doit se déplacer physiquement avant de valider sa position. Le bouton est également plus visible et le premier indice s'affiche correctement (il permet d'initier la chasse avec les premières indications). Cela devrait aider les nouveaux utilisateurs de l'application à participer à la chasse sans se prendre la tête et subir une frustration qu'ils n'auraient certainement pas envie de ressentir lors d'un événement compétitif, ou lors de vacances qui ont pour but de les détendre.
 
-Page de recherches d'indices au commencement de la chasse (Evolution) :
+Page de recherche d'indices au commencement de la chasse (Prototype) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/7f5aa7cc-9b4d-4756-ab03-35202ef8330c)
+
+Page de recherche d'indices au commencement de la chasse (Evolution) :
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/0ab09391-1313-45e2-b190-af8e8e044073)
 
 #### Onglet des chasses en cours
 
 Sur la version prototype de l'application, l'utilisateur n'avait accès sur son profil qu'aux chasses qu'il avait créées. Il lui était donc impossible de reprendre une chasse à laquelle il avait commencé à participer. Cet élément constituerait sûrement une des plus grandes frustrations pour un utilisateur. On peut facilement imaginer qu'en situation réelle, l'utilisateur ferme son application, parcourt un grand nombre de kilomètres en forêt, et découvre avec stupéfaction qu'il n'a aucun moyen de revenir à sa progression actuelle pour la chasse qu'il a lancée. Nous avons donc séparé la page profil en deux onglets, représentant respectivement les chasses créées et les chasses en cours. L'utilisateur peut ainsi reprendre ses chasses et ne jamais craindre de fermer son application par inadvertance. Il pourra continuer son événement ou sa balade en toute sérénité.
+
+Page de profil avec uniquement l'onglet des chasses créées (Prototype) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/b3489532-ce50-4233-a01f-6aa4dfb46812)
 
 Page de profil avec l'onglet des chasses en cours (Evolution) : 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/0ee5ca33-0391-4e9f-bca8-e0b7b486f474)
@@ -141,8 +147,14 @@ Page de profil avec l'onglet des chasses en cours (Evolution) :
 
 Auparavant, le créateur de la chasse pouvait écrire n'importe quel tag personnalisé sur la page de création. De la même manière, il était possible de filtrer les chasses par tag sur la page d'accueil en écrivant les tags voulus. Cela engendrait plus de chaos que nécessaire et n'aidait pas vraiment à filtrer les chasses. En effet, la présence d'une infinité de tags potentiels différents ne rendait pas ce système si différent d'une barre de recherche. A présent, le créateur de la chasse ne peut sélectionner que parmi des tags prédéfinis par l'application, tags que l'on peut retrouver sur la page d'accueil, et qui permettent de restreindre les chasses de façon plus rigoureuse et efficace lors du filtrage. Nous avons également fait en sorte que le filtrage par recherche soit insensible à la casse, ce qui n'a pas été difficile à modifier. Désormais, nous évitons à l'utilisateur des questionnements qui pourraient le perturber et générer du bruit non nécessaire dans son esprit. Il n'a pas à se poser de questions entre deux barres de recherche similaires, et peut simplement écrire dans la barre de recherches, et cliquer sur les différents Chips pour complémenter cette recherche.
 
+Page de création de chasse avec tags personnalisés (Prototype) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/4a9a20e2-3cb8-4edd-883e-083fbb675d22)
+
 Page de création de chasse avec tags prédéfinis (Evolution) : 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/61268e3c-b3c7-439a-80b7-eab92458f580)
+
+Page d'accueil avec filtrage par recherche de tags (Prototype) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/e12b7c32-5734-4837-8c18-14b136bf5a18)
 
 Page d'accueil avec filtrage par tags prédéfinis (Evolution) : 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/41e06338-74b2-45bd-a1d6-055b396644e3)
@@ -151,9 +163,12 @@ Page d'accueil avec filtrage par tags prédéfinis (Evolution) :
 
 Sur la version précédente de l'application, et lors de la création/édition d'une chasse, l'utilisateur avait le choix entre Sauvegarder la chasse (les informations sont mises à jour) et Publier la chasse (sauvegarde + la chasse est publiée donc visible par les autres utilisateurs sur la page d'accueil). Nous avons découvert grâce au test que les deux fonctionnalités étaient trop proches pour que cela soit pertinent de les séparer en deux boutons. Cela engendrait là aussi une confusion sans précédent ("est-ce que publier sauvegarde bien ma chasse ?", "est-ce que je peux à nouveau rendre privée ma chasse ?"). Nous avons donc décidé de n'avoir qu'un seul bouton terminal, le bouton "Sauvegarder", qui a toujours le même but qu'avant. Un paramètre a été ajouté au-dessus des boutons, un Switch permettant de choisir la visibilité de la chasse (publique ou privée), et qui fait office de substitut à la publication lorsque la chasse est publique. Cela donne plus de contrôle aux utilisateurs, une rétroaction visuelle instantanée de leur choix grâce au Switch, et une seule option pour confirmer leurs modifications. Là encore, cela évite une frustration inutile qui aurait fait cogiter les nouveaux utilisateurs.
 
-Page de création de chasse avec le Switch de visibilité activé (Evolution) : 
+Page de création/édition de chasse avec boutons de Sauvegarde et de Publication (Prototype) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/8640e41c-ec76-4a20-8a78-534eb96c441e)
+
+Page de création/édition de chasse avec le Switch de visibilité activé (Evolution) : 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/77d21e44-32e9-44c9-9f58-2791a7ded9b3)
 
 #### Bouton Ajouter Indices
 
-Comme cela avait été demandé, nous avons modifié le texte du bouton "Indices" en "Ajouter Indices" pour mieux refléter son utilité et éviter là encore une réflexion inutile pour l'utilisateur. La modification est directement visible sur la dernière capture d'écran, dans la partie [Confusion entre Sauvegarde et Publication](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#confusion-entre-sauvegarde-et-publication).
+Comme cela avait été demandé, nous avons modifié le texte du bouton "Indices" en "Ajouter Indices" pour mieux refléter son utilité et éviter là encore une réflexion inutile pour l'utilisateur. La modification est directement visible sur les deux dernières captures d'écran, dans la partie [Confusion entre Sauvegarde et Publication](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#confusion-entre-sauvegarde-et-publication).
