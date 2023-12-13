@@ -183,3 +183,17 @@ Page de création/édition de chasse avec le Switch de visibilité activé (Evol
 #### Bouton Ajouter Indices
 
 Comme cela avait été demandé, nous avons modifié le texte du bouton "Indices" en "Ajouter Indices" pour mieux refléter son utilité et éviter là encore une réflexion inutile pour l'utilisateur. La modification est directement visible sur les deux dernières captures d'écran, dans la partie [Confusion entre Sauvegarde et Publication](https://github.com/SamuelFreydier/TrailsOfWonder/wiki/Evolution-du-concept-d'application#confusion-entre-sauvegarde-et-publication).
+
+### Fonctionnalités
+
+Enfin, faisons un tour d'horizon et un résumé des fonctionnalités présentes de l'application, incluant les technologies utilisées.
+
+#### Activité, architecture et navigation
+
+L'intégralité de l'application est développée en Kotlin avec Jetpack Compose et est régie par une seule activité (MainActivity) dont le rôle est principalement de lancer la fonction Compose "TrailsOfWonderApp" qui contient un NavHost. Ce dernier permet de centraliser la navigation entre les pages et les routes de l'application. Il permet également de rajouter aisément une barre de navigation qui sera présente sur plusieurs pages. Chaque page dispose de son propre fichier Kotlin et de sa propre fonction Compose, ainsi que d'autres fonctions spécifiquement utiles à cette page. Voici un aperçu de nos fichiers dans le package 'ui' : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/8ea60f5f-62a9-4b6e-a6b7-8eb8ad2123d3)
+
+#### Authentification
+
+Afin d'accéder au cœur de l'application, l'utilisateur est obligé de s'inscrire/se connecter via un compte. L'intégralité du processus a été facilité par Firebase Authentication, et permet même aux utilisateurs de configurer un nouveau mot de passe par mail s'ils l'ont perdu.
