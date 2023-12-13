@@ -211,6 +211,18 @@ Sur la page d'accueil, l'utilisateur peut défiler parmi toutes les chasses disp
 
 La page de profil de l'utilisateur lui permet de voir toutes les chasses qu'il a créées et de les éditer. En allant sur un autre onglet, il peut accéder à toutes les chasses auxquelles il participe mais qu'il n'a pas terminées, et peut les reprendre, ou bien communiquer avec le créateur de la chasse via un chat (les messages sont stockés sur Firestore). Enfin, il peut accéder à une page de paramètres en cliquant sur l'engrenage, qui pour l'instant ne lui permet que de se déconnecter.
 
+#### Mapping Firestore/Application
+
+Afin de sérialiser les données de notre application jusqu'à Firestore (ou de les désérialiser depuis Firestore jusqu'à l'application), nous utilisons des data class dans des fichiers Kotlin bien spécifiques. Voici les fichiers que nous avons dans le package database : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/e0b06ba6-6d70-468e-9cab-9281e80fe8c1)
+
+Voici par exemple la classe permettant de représenter une chasse en cours : 
+
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/848a230b-ab9d-454f-bcb1-2916e3f9ff1c)
+
+C'est également dans ces fichiers que nous définissons les méthodes effectuant les requêtes sur Firestore (CRUD).
+
 #### Résumé des ajouts depuis le prototype alpha
 
 Voici une liste des changements qui ont été effectués entre la présentation du prototype alpha et la version finale : 
