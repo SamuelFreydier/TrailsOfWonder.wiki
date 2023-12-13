@@ -138,3 +138,14 @@ Page de création de chasse avec tags prédéfinis (Evolution) :
 
 Page d'accueil avec filtrage par tags prédéfinis (Evolution) : 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/41e06338-74b2-45bd-a1d6-055b396644e3)
+
+#### Confusion entre Sauvegarde et Publication
+
+Sur la version précédente de l'application, et lors de la création/édition d'une chasse, l'utilisateur avait le choix entre Sauvegarder la chasse (les informations sont mises à jour) et Publier la chasse (sauvegarde + la chasse est publiée donc visible par les autres utilisateurs sur la page d'accueil). Nous avons découvert grâce au test que les deux fonctionnalités étaient trop proches pour que cela soit pertinent de les séparer en deux boutons. Cela engendrait là aussi une confusion sans précédent ("est-ce que publier sauvegarde bien ma chasse ?", "est-ce que je peux à nouveau rendre privée ma chasse ?"). Nous avons donc décidé de n'avoir qu'un seul bouton terminal, le bouton "Sauvegarder", qui a toujours le même but qu'avant. Un paramètre a été ajouté au-dessus des boutons, un Switch permettant de choisir la visibilité de la chasse (publique ou privée), et qui fait office de substitut à la publication lorsque la chasse est publique. Cela donne plus de contrôle aux utilisateurs, une rétroaction visuelle instantanée de leur choix grâce au Switch, et une seule option pour confirmer leurs modifications. Là encore, cela évite une frustration inutile qui aurait fait cogiter les nouveaux utilisateurs.
+
+Page de création de chasse avec le Switch de visibilité activé (Evolution) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/77d21e44-32e9-44c9-9f58-2791a7ded9b3)
+
+#### Bouton Ajouter Indices
+
+Comme cela avait été demandé, nous avons modifié le texte du bouton "Indices" en "Ajouter Indices" pour mieux refléter son utilité et éviter là encore une réflexion inutile pour l'utilisateur. La modification est directement visible sur la dernière capture d'écran, dans la partie [Confusion entre Sauvegarde et Publication]().
