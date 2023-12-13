@@ -130,6 +130,13 @@ Conformément au retour du test d'utilisabilité, nous avons ajouté un texte en
 Page de recherches d'indices au commencement de la chasse (Evolution) :
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/0ab09391-1313-45e2-b190-af8e8e044073)
 
+#### Onglet des chasses en cours
+
+Sur la version prototype de l'application, l'utilisateur n'avait accès sur son profil qu'aux chasses qu'il avait créées. Il lui était donc impossible de reprendre une chasse à laquelle il avait commencé à participer. Cet élément constituerait sûrement une des plus grandes frustrations pour un utilisateur. On peut facilement imaginer qu'en situation réelle, l'utilisateur ferme son application, parcourt un grand nombre de kilomètres en forêt, et découvre avec stupéfaction qu'il n'a aucun moyen de revenir à sa progression actuelle pour la chasse qu'il a lancée. Nous avons donc séparé la page profil en deux onglets, représentant respectivement les chasses créées et les chasses en cours. L'utilisateur peut ainsi reprendre ses chasses et ne jamais craindre de fermer son application par inadvertance. Il pourra continuer son événement ou sa balade en toute sérénité.
+
+Page de profil avec l'onglet des chasses en cours (Evolution) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/0ee5ca33-0391-4e9f-bca8-e0b7b486f474)
+
 #### Tags prédéfinis et filtrage insensible à la casse
 
 Auparavant, le créateur de la chasse pouvait écrire n'importe quel tag personnalisé sur la page de création. De la même manière, il était possible de filtrer les chasses par tag sur la page d'accueil en écrivant les tags voulus. Cela engendrait plus de chaos que nécessaire et n'aidait pas vraiment à filtrer les chasses. En effet, la présence d'une infinité de tags potentiels différents ne rendait pas ce système si différent d'une barre de recherche. A présent, le créateur de la chasse ne peut sélectionner que parmi des tags prédéfinis par l'application, tags que l'on peut retrouver sur la page d'accueil, et qui permettent de restreindre les chasses de façon plus rigoureuse et efficace lors du filtrage. Nous avons également fait en sorte que le filtrage par recherche soit insensible à la casse, ce qui n'a pas été difficile à modifier. Désormais, nous évitons à l'utilisateur des questionnements qui pourraient le perturber et générer du bruit non nécessaire dans son esprit. Il n'a pas à se poser de questions entre deux barres de recherche similaires, et peut simplement écrire dans la barre de recherches, et cliquer sur les différents Chips pour complémenter cette recherche.
