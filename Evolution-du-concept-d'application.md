@@ -124,7 +124,17 @@ Les changements apportés dans l'implémentation sont décrits plus en détails 
 
 #### Page de recherches d'indices
 
-Conformément au retour du test d'utilisabilité, nous avons ajouté un texte en italique entre les indices trouvés et le bouton de validation de position, pour indiquer à l'utilisateur qu'il doit se déplacer physiquement avant de valider sa position. Le bouton est également plus visible et le premier indice s'affiche correctement (il permet d'initier la chasse avec les premières indications).
+Conformément au retour du test d'utilisabilité, nous avons ajouté un texte en italique entre les indices trouvés et le bouton de validation de position, pour indiquer à l'utilisateur qu'il doit se déplacer physiquement avant de valider sa position. Le bouton est également plus visible et le premier indice s'affiche correctement (il permet d'initier la chasse avec les premières indications). Cela devrait aider les nouveaux utilisateurs de l'application à participer à la chasse sans se prendre la tête et subir une frustration qu'ils n'auraient certainement pas envie de ressentir lors d'un événement compétitif, ou lors de vacances qui ont pour but de les détendre.
 
 Page de recherches d'indices au commencement de la chasse (Evolution) :
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/0ab09391-1313-45e2-b190-af8e8e044073)
+
+#### Tags prédéfinis et filtrage insensible à la casse
+
+Auparavant, le créateur de la chasse pouvait écrire n'importe quel tag personnalisé sur la page de création. De la même manière, il était possible de filtrer les chasses par tag sur la page d'accueil en écrivant les tags voulus. Cela engendrait plus de chaos que nécessaire et n'aidait pas vraiment à filtrer les chasses. En effet, la présence d'une infinité de tags potentiels différents ne rendait pas ce système si différent d'une barre de recherche. A présent, le créateur de la chasse ne peut sélectionner que parmi des tags prédéfinis par l'application, tags que l'on peut retrouver sur la page d'accueil, et qui permettent de restreindre les chasses de façon plus rigoureuse et efficace lors du filtrage. Nous avons également fait en sorte que le filtrage par recherche soit insensible à la casse, ce qui n'a pas été difficile à modifier. Désormais, nous évitons à l'utilisateur des questionnements qui pourraient le perturber et générer du bruit non nécessaire dans son esprit. Il n'a pas à se poser de questions entre deux barres de recherche similaires, et peut simplement écrire dans la barre de recherches, et cliquer sur les différents Chips pour complémenter cette recherche.
+
+Page de création de chasse avec tags prédéfinis (Evolution) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/61268e3c-b3c7-439a-80b7-eab92458f580)
+
+Page d'accueil avec filtrage par tags prédéfinis (Evolution) : 
+![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/41e06338-74b2-45bd-a1d6-055b396644e3)
