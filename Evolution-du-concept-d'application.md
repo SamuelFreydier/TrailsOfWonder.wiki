@@ -211,7 +211,7 @@ Sur la page d'accueil, l'utilisateur peut défiler parmi toutes les chasses disp
 
 La page de profil de l'utilisateur lui permet de voir toutes les chasses qu'il a créées et de les éditer. En allant sur un autre onglet, il peut accéder à toutes les chasses auxquelles il participe mais qu'il n'a pas terminées, et peut les reprendre, ou bien communiquer avec le créateur de la chasse via un chat (les messages sont stockés sur Firestore). Enfin, il peut accéder à une page paramètres en cliquant sur l'engrenage, qui pour l'instant ne lui permet que de se déconnecter.
 
-#### Ajouts depuis le prototype alpha
+#### Résumé des ajouts depuis le prototype alpha
 
 Voici une liste des changements qui ont été effectués entre la présentation du prototype alpha et la version finale : 
 
