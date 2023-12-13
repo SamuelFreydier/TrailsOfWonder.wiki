@@ -221,7 +221,7 @@ Voici par exemple la classe permettant de représenter une chasse en cours :
 
 ![image](https://github.com/SamuelFreydier/TrailsOfWonder/assets/66027114/848a230b-ab9d-454f-bcb1-2916e3f9ff1c)
 
-C'est également dans ces fichiers que nous définissons les méthodes effectuant les requêtes sur Firestore (CRUD).
+C'est également dans ces fichiers que nous définissons les fonctions effectuant les requêtes sur Firestore (CRUD).
 
 #### Résumé des ajouts depuis le prototype alpha
 
